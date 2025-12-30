@@ -1,0 +1,23 @@
+# --- Core Math & Data (Locked to NumPy 1.x for TensorFlow/Transformers) ---
+numpy
+pandas
+scipy
+numba
+pywavelets
+astropy
+
+# --- AI Frameworks (Synced for Python 3.11/3.12) ---
+tensorflow
+torch
+transformers
+easyocr
+
+# --- Image Processing & Violation Detection ---
+# Version 0.9.22 is the 'bridge' version that supports NumPy 1.x and Python 3.12
+inference-sdk
+pillow
+opencv-python
+
+# --- Interface ---
+streamlit
+pyfume

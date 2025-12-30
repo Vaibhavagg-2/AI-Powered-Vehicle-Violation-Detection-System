@@ -1,0 +1,137 @@
+Source: car-wbs-MH12FU1014_00000.png | Plate: 
+
+--- NEW SESSION STARTED ---
+ID: AN1.jpg | Plate: AKO1P9687
+
+--- NEW SESSION STARTED ---
+ID: Video_Obj_26 | Plate: IOCE884Z
+[2025-12-26 17:46:11] Video_Car_43 -> OZ2073882
+[2025-12-26 18:32:23] Video_Car_43 -> OZ2073882
+
+--- NEW SESSION STARTED ---
+ID: AN1.jpg | Plate: AKO1P9687
+
+
+--- NEW SESSION STARTED: 2025-12-26 18:45:01 ---
+
+--- NEW SESSION STARTED: 2025-12-26 18:47:54 ---
+[18:48:15] Image:AN1.jpg -> AN01P9687
+
+--- NEW SESSION STARTED: 2025-12-26 18:58:05 ---
+
+--- NEW SESSION STARTED: 2025-12-26 19:03:15 ---
+[19:04:30] Video_Car_5 -> MM11C0W
+[19:04:54] Video_Car_8 -> 2MLLB2
+[19:04:56] Video_Car_9 -> Z402882U
+[19:04:58] Video_Car_10 -> O4828RA02KH
+[19:04:59] Video_Car_11 -> EH02HKN2
+[19:05:00] Video_Car_12 -> JB2E1KAHH
+
+--- NEW SESSION STARTED: 2025-12-26 19:07:49 ---
+[19:10:01] Video_Final_ID_5 -> 3I02NNWTT2E
+[19:10:04] Video_Final_ID_8 -> 2MLLB2
+[19:10:06] Video_Final_ID_9 -> Z402882U
+[19:10:09] Video_Final_ID_10 -> O4828RA02KH
+[19:10:10] Video_Final_ID_11 -> EH02HKN2
+[19:10:14] Video_Final_ID_12 -> AB2C7KH0HH
+
+--- NEW SESSION STARTED: 2025-12-27 14:53:06 ---
+[14:53:35] Image:AAAAAAAAAA.jpg -> IS02513335
+
+--- NEW SESSION STARTED: 2025-12-27 15:02:42 ---
+[15:04:04] Image:car-wbs-MH12FU1014_00000.png -> EH12FU4049I5LLERTNTTXAXLA511T
+
+--- NEW SESSION STARTED: 2025-12-27 15:07:41 ---
+[15:08:05] Image:car-wbs-MH12FU1014_00000.png -> VDU11
+
+--- NEW SESSION STARTED: 2025-12-27 15:11:12 ---
+[15:11:29] Image:car-wbs-MH12FU1014_00000.png -> VA12F1014
+
+--- NEW SESSION STARTED: 2025-12-27 15:12:23 ---
+[15:12:47] Image:AN1.jpg -> AR01P9687
+
+--- NEW SESSION STARTED: 2025-12-27 15:15:50 ---
+[15:16:14] Image:car-wbs-MH12FU1014_00000.png -> K4QU1013
+
+--- NEW SESSION STARTED: 2025-12-27 15:18:59 ---
+[15:19:17] Image:car-wbs-MH12FU1014_00000.png -> KRU1013
+
+--- NEW SESSION STARTED: 2025-12-27 15:19:55 ---
+[15:20:12] Image:AN1.jpg -> AN01P9687
+
+--- NEW SESSION STARTED: 2025-12-27 16:00:27 ---
+[16:00:47] Image:AN1.jpg -> AN01P9687
+FILE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+FILE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+FILE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+FILE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+FILE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+FILE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+IMAGE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+IMAGE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+IMAGE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+IMAGE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+IMAGE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+IMAGE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+IMAGE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+IMAGE: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | PLATE: 
+[Sat Dec 27 18:11:32 2025] File: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | Type: Motorcycle | Plate: PLATE
+[Sat Dec 27 18:11:32 2025] File: man-riding-motorcycle-on-the-road-without-helmet-W5PX96.jpg | Type: Motorcycle | Plate: TE
+
+--- NEW SESSION STARTED: 2025-12-27 18:36:11 ---
+
+--- SESSION STARTED: 2025-12-27 18:37:43 ---
+
+--- SESSION STARTED: 2025-12-27 18:40:48 ---
+
+--- SESSION STARTED: 2025-12-27 18:42:27 ---
+
+--- SESSION STARTED: 2025-12-27 18:43:19 ---
+[18:43:46] IMAGE_VAN -> ANO1P9687
+
+--- SESSION STARTED: 2025-12-27 18:45:20 ---
+
+--- SESSION STARTED: 2025-12-27 18:47:29 ---
+
+--- SESSION STARTED: 2025-12-27 18:48:26 ---
+[18:48:47] IMAGE_MOTORCYCLE -> N
+
+--- SESSION STARTED: 2025-12-27 18:49:50 ---
+
+--- SESSION STARTED: 2025-12-27 18:52:06 ---
+
+--- SESSION STARTED: 2025-12-27 18:53:01 ---
+
+--- SESSION STARTED (MAX SENSITIVITY): 2025-12-27 18:56:29 ---
+
+--- SESSION STARTED (CLEAN PLATE MODE): 2025-12-27 18:58:47 ---
+
+--- SESSION STARTED (COLOR-CODED CLEAN MODE): 2025-12-27 19:02:21 ---
+
+--- SESSION STARTED (AUTO-CORRECT MODE): 2025-12-27 19:04:19 ---
+
+--- SESSION STARTED (AUTO-CORRECT MODE): 2025-12-28 14:33:06 ---
+
+--- SESSION STARTED (AUTO-CORRECT + COUNTER): 2025-12-28 14:38:48 ---
+
+--- SESSION STARTED (ANTI-HUMAN FILTER): 2025-12-28 14:41:53 ---
+
+--- SESSION STARTED (AUTO-CORRECT + COUNTER): 2025-12-28 14:42:53 ---
+
+--- SESSION STARTED (AUTO-CORRECT MODE): 2025-12-28 14:44:14 ---
+
+--- SESSION STARTED (DE-DUPLICATION MODE): 2025-12-28 14:51:50 ---
+
+--- SESSION STARTED (STABLE LABEL MODE): 2025-12-28 14:54:47 ---
+ID: 3 | Type: CART | Plate: IAC | Entry: 15:15:09 | Exit: 15:15:11
+ID: 0 | Type: MOTORCYCLE | Plate: 9153790 | Entry: 15:18:50 | Exit: 15:19:45
+ID: IMAGE_RESULT | Type: VAN | Plate: FANO1P9687 | Entry: 15:21:08 | Exit: 15:21:08
+ID: STATIC | Type: BUS | Plate: TRU | Entry: 15:53:56 | Exit: 15:53:56
+ID: STATIC_IMG | Type: AUTO | Plate: ANO1P9687 | Entry: 15:56:41 | Exit: 15:56:41
+ID: 4 | Type: CAR | Plate: 063790 | Entry: 16:07:04 | Exit: 16:07:11
+ID: IMAGE | Type: TRUCK | Plate: VKI2FU1014 | Entry: 16:08:01 | Exit: 16:08:01
+ID: IMAGE | Type: CAR | Plate: VHI2UU1019 | Entry: 16:08:05 | Exit: 16:08:05
+ID: IMAGE | Type: BUS | Plate: FA6 | Entry: 17:23:24 | Exit: 17:23:24
+ID: IMAGE | Type: BUS | Plate: JRU | Entry: 17:26:54 | Exit: 17:26:54
+ID: IMAGE | Type: BUS | Plate: JRU | Entry: 14:15:53 | Exit: 14:15:53
+ID: IMAGE | Type: AUTO | Plate: AMO1P9687 | Entry: 14:20:15 | Exit: 14:20:15
